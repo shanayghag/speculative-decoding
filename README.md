@@ -50,13 +50,13 @@ text = speculative_decoder.generate(
 
 ```python
 # Baseline: target model only
-baseline_text, baseline_time = decoder.generate_baseline(
+baseline_text, baseline_time = speculative_decoder.generate_baseline(
     prompt="Once upon a time",
     max_length=128,
 )
 
 # Speculative decoding
-spec_text = decoder.generate(
+spec_text = speculative_decoder.generate(
     prompt="Once upon a time",
     max_length=128,
     k=4,
