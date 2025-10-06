@@ -27,10 +27,10 @@ pip install torch transformers
 ### Basic Example
 
 ```python
-from speculative_decoder import SpeculativeDecoder
+from decoder import SpeculativeDecoder
 
 # Initialize with target and draft models
-decoder = SpeculativeDecoder(
+speculative_decoder = SpeculativeDecoder(
     target_model_name="gpt2-medium",
     draft_model_name="gpt2",
     device="cuda",
@@ -39,7 +39,7 @@ decoder = SpeculativeDecoder(
 )
 
 # Generate text
-text = decoder.generate(
+text = speculative_decoder.generate(
     prompt="Once upon a time",
     max_length=128,
     k=4,  # Number of draft tokens per iteration
