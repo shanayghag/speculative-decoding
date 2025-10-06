@@ -1,0 +1,10 @@
+[project]
+name = "speculative-decoding"
+version = "0.1.0"
+description = "An implementation of speculative sampling to accelerate large language model inference using a draft-target model architecture"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.8.0",
+    "transformers>=4.57.0",
+]
